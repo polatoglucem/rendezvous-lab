@@ -1,0 +1,4 @@
+Primary distribution: {'a': 0.2018, 'b': 0.4066, 'c': 0.1974, 'd': 0.1943}
+Add equal-capacity node: {'primary': 0.16785, 'replica_membership': 0.3489}
+Remove node c: {'primary': 0.1974, 'replica_membership': 0.43345}
+Modulo baseline (primary only): 0.79965
